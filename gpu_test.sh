@@ -5,6 +5,7 @@
 #SBATCH --time=00:05:00
 #SBATCH --partition=GPU
 #SBATCH --gres=gpu:1
+##SBATCH --gres=gpu:A40:1 # You can also request specific GPU model if needed
 
 # Activate environment (if using conda/venv)
 # source /path/to/your/env/activate
