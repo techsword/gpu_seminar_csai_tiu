@@ -2,7 +2,7 @@
 
 ## Request interactive session
 ```bash
-salloc --nodes=1 --ntasks=1 --time=01:00:00 --gres=gpu:1 --name interactive
+salloc --nodes=1 --ntasks=1 --time=01:00:00 --gres=gpu:1 --job-name interactive
 ```
 
 ## Check if we have GPU
